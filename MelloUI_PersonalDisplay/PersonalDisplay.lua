@@ -6584,8 +6584,7 @@ function Shield.Log()
 	for _ in pairs(S.fresh) do
 		waiting = waiting + 1
 	end
-	MelloUI:Print("Waiting: %s; buffs of yours not told yet: %d.", S.castSpell and string.format(
-		MelloUI.Lang.F("your cast of %s, %.2f s ago", SpellText(S.castSpell), GetTime() - S.castAt) or MelloUI.Lang.T("no cast of a shield"), waiting)
+	MelloUI:Print("Waiting: %s; buffs of yours not told yet: %d.", S.castSpell and MelloUI.Lang.F("your cast of %s, %.2f s ago", SpellText(S.castSpell), GetTime() - S.castAt) or MelloUI.Lang.T("no cast of a shield"), waiting)
 	MelloUI:Print("Your buffs were read last through: %s.", READ[S.lastRead] or "nothing yet")
 	local api = _G.C_UnitAuras
 	local okL, ids = pcall(api and api.GetUnitAuraInstanceIDs or error, "player", "HELPFUL")
