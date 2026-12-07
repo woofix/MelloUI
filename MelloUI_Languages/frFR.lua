@@ -951,6 +951,7 @@ Lang:Add("frFR", {
 	["Guild And Friends While Typing"] = "Rechercher dans la guilde et les amis",
 	["Subject from the First Item"] = "Remplir le sujet automatiquement",
 	["An empty subject takes the name of the first item you attach, with its count for a stack. What you type yourself stays."] = "Si le sujet est vide, le nom du premier objet joint est utilisé, avec sa quantité s’il s’agit d’une pile. Un sujet que vous avez saisi reste inchangé.",
+
 	-- DemonGrimoires
 	["Demon Grimoires"] = "Grimoires démoniaques",
 	["Notes what each of your demons knows whenever it is out, and marks the grimoires at the vendor and in tooltips as known or new: no need to summon each demon in front of the vendor. Summon each demon once first, so MelloUI can note what it knows."] = "Note ce que chacun de vos démons connaît dès qu'il est invoqué, et marque les grimoires chez le marchand et dans les infobulles comme connus ou nouveaux : plus besoin d'invoquer chaque démon devant le marchand. Invoquez d'abord chaque démon une fois, pour que MelloUI note ce qu'il connaît.",
