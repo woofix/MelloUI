@@ -2998,6 +2998,9 @@ Lang:Add("frFR", {
 	["The Role Picker is off: switch it on in Quality of Life > Role Picker."] = "Le choix du rôle est désactivé : activez-le dans Confort > Choix du rôle.",
 	-- Modules/MailRecipients.lua
 	["Recipients"] = "Destinataires",
+	["guild"] = "guilde",
+	["friend"] = "ami",
+	["you"] = "vous",
 	["Pick one of your characters or a Battle.net friend's character to send this letter to."] = "Choisissez l’un de vos personnages ou celui d’un ami Battle.net pour lui envoyer cette lettre.",
 	["Your Characters"] = "Vos personnages",
 	["Battle.net Friends"] = "Amis Battle.net",
