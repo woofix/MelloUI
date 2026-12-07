@@ -990,7 +990,6 @@ Lang:Add("frFR", {
 	["The last names you sent a letter to stand in the list, strangers too. Off: none shown and none kept."] = "Les derniers destinataires de vos courriers restent dans la liste, même s’ils ne sont pas dans vos contacts. Désactivé : aucun nom n’est affiché ni conservé.",
 	["This group"] = "Ce groupe",
 	["What you type in To also looks through your guild and your friends list, as the game's own name list does. Off: only the names of the list itself."] = "La saisie dans le champ Destinataire recherche aussi les membres de votre guilde et vos amis, comme la liste de noms du jeu. Désactivé : seuls les noms de la liste MelloUI sont recherchés.",
-
 	-- DemonGrimoires
 	["Demon Grimoires"] = "Grimoires démoniaques",
 	["Notes what each of your demons knows whenever it is out, and marks the grimoires at the vendor and in tooltips as known or new: no need to summon each demon in front of the vendor. Summon each demon once first, so MelloUI can note what it knows."] = "Note ce que chacun de vos démons connaît dès qu'il est invoqué, et marque les grimoires chez le marchand et dans les infobulles comme connus ou nouveaux : plus besoin d'invoquer chaque démon devant le marchand. Invoquez d'abord chaque démon une fois, pour que MelloUI note ce qu'il connaît.",
